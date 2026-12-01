@@ -1,0 +1,33 @@
+{
+  "name": "dramat-mitang",
+  "version": "1.0.0",
+  "description": "在 Codex 中使用蜜糖创作短剧。",
+  "author": {
+    "name": "蜜糖",
+    "url": "https://www.mitangtv.com"
+  },
+  "homepage": "https://www.mitangtv.com/plugin/",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "蜜糖",
+    "shortDescription": "蜜糖短剧创作：项目、剧本、画布对话与生成",
+    "longDescription": "在 Codex 中查看和创建蜜糖短剧项目、把剧本写入画布、与画布 Agent 对话、提交和跟踪图像及视频生成任务、浏览技能市场。使用自己的蜜糖账号在浏览器中完成授权。",
+    "developerName": "蜜糖",
+    "category": "Creativity",
+    "capabilities": [
+      "Read",
+      "Write",
+      "Interactive"
+    ],
+    "brandColor": "#2563EB",
+    "websiteURL": "https://www.mitangtv.com/plugin/",
+    "logo": "./assets/dramat-icon.svg",
+    "composerIcon": "./assets/dramat-icon.svg",
+    "defaultPrompt": [
+      "查看我在蜜糖中的短剧项目",
+      "帮我把这段剧本做成一个短剧项目并开始对话创作",
+      "在蜜糖里新建项目并生成画面"
+    ]
+  },
+  "mcpServers": "./.mcp.json"
+}
