@@ -1,0 +1,33 @@
+{
+  "name": "dramat-mengju",
+  "version": "1.0.0",
+  "description": "在 Codex 中使用梦剧AI创作短剧。",
+  "author": {
+    "name": "梦剧AI",
+    "url": "https://www.mengjuai.com"
+  },
+  "homepage": "https://www.mengjuai.com/plugin/",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "梦剧AI",
+    "shortDescription": "梦剧AI短剧创作：项目、剧本、画布对话与生成",
+    "longDescription": "在 Codex 中查看和创建梦剧AI短剧项目、把剧本写入画布、与画布 Agent 对话、提交和跟踪图像及视频生成任务、浏览技能市场。使用自己的梦剧AI账号在浏览器中完成授权。",
+    "developerName": "梦剧AI",
+    "category": "Creativity",
+    "capabilities": [
+      "Read",
+      "Write",
+      "Interactive"
+    ],
+    "brandColor": "#2563EB",
+    "websiteURL": "https://www.mengjuai.com/plugin/",
+    "logo": "./assets/dramat-icon.svg",
+    "composerIcon": "./assets/dramat-icon.svg",
+    "defaultPrompt": [
+      "查看我在梦剧AI中的短剧项目",
+      "帮我把这段剧本做成一个短剧项目并开始对话创作",
+      "在梦剧AI里新建项目并生成画面"
+    ]
+  },
+  "mcpServers": "./.mcp.json"
+}
