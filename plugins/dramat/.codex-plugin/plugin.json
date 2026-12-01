@@ -14,7 +14,11 @@
     "longDescription": "在 Codex 中查看和创建易梦短剧项目、把剧本写入画布、与画布 Agent 对话、提交和跟踪图像及视频生成任务、浏览技能市场。使用自己的易梦账号在浏览器中完成授权。",
     "developerName": "易梦",
     "category": "Creativity",
-    "capabilities": ["Read", "Write", "Interactive"],
+    "capabilities": [
+      "Read",
+      "Write",
+      "Interactive"
+    ],
     "brandColor": "#2563EB",
     "websiteURL": "https://yimengaigc.com/plugin/",
     "logo": "./assets/dramat-icon.svg",

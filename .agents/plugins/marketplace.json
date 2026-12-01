@@ -1,7 +1,7 @@
 {
   "name": "yimeng",
   "interface": {
-    "displayName": "短剧创作插件市场"
+    "displayName": "易梦 Codex 插件市场"
   },
   "plugins": [
     {
@@ -9,30 +9,6 @@
       "source": {
         "source": "local",
         "path": "./plugins/dramat"
-      },
-      "policy": {
-        "installation": "AVAILABLE",
-        "authentication": "ON_INSTALL"
-      },
-      "category": "Creativity"
-    },
-    {
-      "name": "dramat-mitang",
-      "source": {
-        "source": "local",
-        "path": "./plugins/dramat-mitang"
-      },
-      "policy": {
-        "installation": "AVAILABLE",
-        "authentication": "ON_INSTALL"
-      },
-      "category": "Creativity"
-    },
-    {
-      "name": "dramat-mengju",
-      "source": {
-        "source": "local",
-        "path": "./plugins/dramat-mengju"
       },
       "policy": {
         "installation": "AVAILABLE",

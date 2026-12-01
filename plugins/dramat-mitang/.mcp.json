@@ -1,9 +1,0 @@
-{
-  "mcpServers": {
-    "dramat-mitang": {
-      "type": "http",
-      "url": "https://www.mitangtv.com/mcp",
-      "tool_timeout_sec": 1200
-    }
-  }
-}

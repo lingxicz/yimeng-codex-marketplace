@@ -1,9 +1,0 @@
-{
-  "mcpServers": {
-    "dramat-mengju": {
-      "type": "http",
-      "url": "https://www.mengjuai.com/mcp",
-      "tool_timeout_sec": 1200
-    }
-  }
-}

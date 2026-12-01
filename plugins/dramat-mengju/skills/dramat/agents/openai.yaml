@@ -1,4 +1,0 @@
-interface:
-  display_name: "梦剧AI"
-  short_description: "梦剧AI短剧创作：项目、剧本、画布对话与生成"
-  default_prompt: "查看我的梦剧AI短剧项目。"
