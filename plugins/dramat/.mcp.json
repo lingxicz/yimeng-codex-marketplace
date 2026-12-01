@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "dramat": {
+      "type": "http",
+      "url": "https://yimengaigc.com/mcp",
+      "tool_timeout_sec": 1200
+    }
+  }
+}
